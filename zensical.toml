@@ -1,0 +1,41 @@
+# ============================================================================
+# jupyter-knative docs site config (Zensical) — see kb/templates/zensical.toml
+# ============================================================================
+
+[project]
+site_name = "jupyter-knative"
+site_description = "Course research: JupyterHub + KubeSpawner vs Knative Serving for interactive JupyterLab (scale-to-zero)."
+site_url = "https://csed-ucm.github.io/jupyter-knative/"
+repo_url = "https://github.com/csed-ucm/jupyter-knative"
+repo_name = "csed-ucm/jupyter-knative"
+edit_uri = "edit/main/docs/"
+copyright = "Copyright &copy; CSED / UC Merced"
+
+nav = [
+    { "Index" = "index.md" },
+    { "Quick Start" = "quickstart.md" },
+    { "Architecture" = "architecture.md" },
+    { "Infrastructure" = "infrastructure.md" },
+    { "Features" = "features.md" },
+    { "Problem" = "problem.md" },
+    { "User Stories" = "user-stories.md" },
+    { "Use Cases" = "use-cases.md" },
+    { "Diagrams" = "diagrams.md" },
+    { "ADRs" = "adr/index.md" },
+    { "Roadmap" = "roadmap.md" },
+]
+
+[project.theme]
+variant = "classic"
+
+[project.theme.palette]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.theme.palette]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
